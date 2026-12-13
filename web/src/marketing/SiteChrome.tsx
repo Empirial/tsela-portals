@@ -92,7 +92,7 @@ export function SiteFooter() {
         </Link>
         <p>
           © Tsela Assist. All rights reserved.
-          <span className="mt-1 block text-xs text-white/50 sm:mt-0 sm:ml-3 sm:inline">Developed by Lufuno Mphela</span>
+          <span className="mt-1 block text-xs text-white/50 sm:mt-0 sm:ml-3 sm:inline">Developed by Lufuno Mphela · <a href="https://empirialdesigns.co.za" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-lime">Website by Empirial Designs</a></span>
         </p>
         <div className="flex gap-6">
           <Link to="/download" className="font-semibold text-white hover:text-lime">
